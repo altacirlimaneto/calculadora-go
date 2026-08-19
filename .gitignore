@@ -1,0 +1,21 @@
+# Binários e executáveis
+calc
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Diretórios de build e testes
+bin/
+dist/
+*.out
+*.test
+
+# Arquivos temporários e de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
